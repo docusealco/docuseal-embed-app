@@ -1,6 +1,6 @@
-FROM alpine
+FROM node:24.22.1-alpine3.24
 
-RUN apk add --no-cache nodejs yarn git
+RUN apk add --no-cache git
 
 ENV NODE_ENV=production
 ENV REACT_APP_DOCUSEAL_URL=https://docuseal.com
